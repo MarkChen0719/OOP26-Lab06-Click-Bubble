@@ -24,18 +24,3 @@ cmake -B build
 cmake --build build
 .\build\OOP_Raylib_Lab.exe
 ```
-
-## 繳交說明
-
-繳交到 GitHub 時，請上傳原始碼與專案設定檔即可，例如：
-
-- `CMakeLists.txt`
-- `README.md`
-- `.gitignore`
-- `include/`
-- `src/`
-- `resources/`
-
-`build/` 是本機編譯產生的資料夾，裡面包含執行檔、CMake cache 與電腦上的路徑設定，不建議上傳到 GitHub
-
-如果在其他電腦上無法直接使用上述指令編譯，可能需要先確認 raylib、CMake 與 C++ compiler 是否已正確安裝，或依照該電腦的 raylib 環境調整編譯方式
